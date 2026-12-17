@@ -1,0 +1,25 @@
+{
+  "constante": 60,
+  "fontes": [
+    {
+      "nome": "Lexical",
+      "peso": 1,
+      "ids": [
+        "edital",
+        "calendário",
+        "horário",
+        "atas"
+      ]
+    },
+    {
+      "nome": "Vetorial",
+      "peso": 1.2,
+      "ids": [
+        "horário",
+        "calendário",
+        "matrícula",
+        "edital"
+      ]
+    }
+  ]
+}
